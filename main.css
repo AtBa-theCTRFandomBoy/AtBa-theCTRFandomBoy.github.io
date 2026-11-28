@@ -6,6 +6,7 @@ body {
   background:url('
 https://ctrhome.github.io/play/wasm/cut-the-rope-experiments/tilebg.jpg
     ')no-repeat center center ;
+  background-size:cover;
   color:#000;
 }
 a{text-decoration:none;}
