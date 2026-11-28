@@ -10,7 +10,10 @@
 <body>
  <header>
    <h1>AtBa the CTRFandom Boy</h1>
- <button style="background:transparent; border:0;">
+ <button
+   aria-label="Menu"
+   title="Menu"
+   style="background:transparent; border:0;">
 <svg
   xmlns="http://www.w3.org/2000/svg"
   width="24"
@@ -44,7 +47,10 @@
     <video width="600" height="400" controls>
       <source src="https://dl.dropboxusercontent.com/scl/fi/0cs8kdafbalzbqbq4uvh4/Cut-the-Rope-Experiments-Bath-Time-update.mp4?rlkey=xy8y1hd7psrry6gv1d8g41rgy&st=eo5pexgs&dl=0"/>
     </video>
-    <iframe frameborder="0" width="480" height="360" 
+    <iframe
+      frameborder="0"
+      width="600" 
+      height="400" 
       src="https://ctrhome.github.io/play/wasm/cut-the-rope-experiments/"></iframe>
   </main>
   <br>
@@ -54,7 +60,7 @@
    &copy; 2026 AtBa Studios All rights reserved. The site is powered by <a href="https://github.com">GitHub</a><br>
 <a href="https://github.com/AtBa-theCTRFandomBoy"><i class="fa-brands fa-github" title="Github" aria-label="Github"></i></a>
   </footer>
-  <script>
+  <script id="javascript-debug-msg">
     const ua=navigator.userAgent;
     console.log(ua);
     this.style="background:#f0f0f0;";
