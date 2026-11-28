@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">AtBa Logo</title>
+  <desc id="description">AtBa logo</desc>
+  <rect width="512" height="512" rx="96" fill="#111827"/>
+  <circle cx="256" cy="256" r="172" fill="#38bdf8"/>
+  <text x="256" y="305" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="190" font-weight="800">A</text>
+</svg>
